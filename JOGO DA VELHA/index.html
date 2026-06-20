@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jogo da Velha Cyberpunk</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="game-shell" aria-labelledby="titulo-jogo">
+        <header class="hero">
+          <div>
+            <p class="eyebrow">Projeto HTML, CSS e JavaScript</p>
+            <h1 id="titulo-jogo">Jogo da Velha Cyberpunk</h1>
+          </div>
+          <div class="status-chip" id="statusChip" aria-live="polite">Sua vez</div>
+        </header>
+
+        <section class="hud" aria-label="Painel de pontuação">
+          <article class="hud-card">
+            <span>Jogador</span>
+            <strong id="pontosJogador">0</strong>
+          </article>
+          <article class="hud-card">
+            <span>IA</span>
+            <strong id="pontosComputador">0</strong>
+          </article>
+          <article class="hud-card">
+            <span>Empates</span>
+            <strong id="empates">0</strong>
+          </article>
+          <article class="hud-card">
+            <span>Tentativas</span>
+            <strong><span id="tentativas">0</span>/9</strong>
+          </article>
+          <article class="hud-card timer-card">
+            <span>Tempo</span>
+            <strong id="tempo">30s</strong>
+          </article>
+        </section>
+
+        <section class="controls" aria-label="Controles da partida">
+          <label for="dificuldade">Dificuldade</label>
+          <select id="dificuldade">
+            <option value="facil">Fácil</option>
+            <option value="medio">Médio</option>
+            <option value="dificil">Difícil</option>
+          </select>
+
+          <label for="tempoPartida">Tempo</label>
+          <select id="tempoPartida">
+            <option value="30">30s</option>
+            <option value="45">45s</option>
+            <option value="60">60s</option>
+          </select>
+
+          <button type="button" id="reiniciarPartida">Reiniciar</button>
+          <button type="button" id="zerarPlacar" class="secondary">Zerar placar</button>
+        </section>
+
+        <section class="arena" aria-label="Tabuleiro do jogo da velha">
+          <img
+            class="circuit-art"
+            src="assets/circuito-cyberpunk.svg"
+            alt=""
+            aria-hidden="true"
+          />
+
+          <div class="board" id="tabuleiro" role="grid" aria-label="Tabuleiro 3 por 3">
+            <button type="button" class="cell" data-index="0" role="gridcell" aria-label="Casa 1"></button>
+            <button type="button" class="cell" data-index="1" role="gridcell" aria-label="Casa 2"></button>
+            <button type="button" class="cell" data-index="2" role="gridcell" aria-label="Casa 3"></button>
+            <button type="button" class="cell" data-index="3" role="gridcell" aria-label="Casa 4"></button>
+            <button type="button" class="cell" data-index="4" role="gridcell" aria-label="Casa 5"></button>
+            <button type="button" class="cell" data-index="5" role="gridcell" aria-label="Casa 6"></button>
+            <button type="button" class="cell" data-index="6" role="gridcell" aria-label="Casa 7"></button>
+            <button type="button" class="cell" data-index="7" role="gridcell" aria-label="Casa 8"></button>
+            <button type="button" class="cell" data-index="8" role="gridcell" aria-label="Casa 9"></button>
+          </div>
+        </section>
+
+        <footer class="message-bar">
+          <p id="mensagem">Escolha uma casa para iniciar a invasão.</p>
+        </footer>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
